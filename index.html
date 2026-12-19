@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#b51f32" />
+    <meta name="description" content="BK Exchange — Không gian chia sẻ linh kiện, thiết bị và tài nguyên học tập dành cho sinh viên Bách khoa Hà Nội. Bản demo học phần Đổi mới sáng tạo và Khởi nghiệp." />
+    <title>BK Exchange · Cùng Bách khoa sẻ chia</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+        <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5v9l-9 5-9-5V8l9-5Z M3 8l9 5 9-5 M12 13v9 M7.5 5.5l9 5"/></symbol>
+        <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/><rect x="9" y="9" width="6" height="6" rx="1"/></symbol>
+        <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14 6a5 5 0 0 0-6 6L3 17a3 3 0 0 0 4 4l5-5a5 5 0 0 0 6-6l-3 3-4-4 3-3Z"/></symbol>
+        <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5C8 2 4 3 2 4v15c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1V4c-2-1-6-2-10 1Zm0 0v15"/></symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+        <symbol id="i-pencil" viewBox="0 0 24 24"><path d="m15 4 5 5M3 21l5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L4 16l-1 5Z"/></symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-3 2V11.5a10 10 0 0 1 20 0Z"/><path d="M6 10h10M6 14h6"/></symbol>
+        <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 8a9 9 0 1 0 1 8M20 3v6h-6"/></symbol>
+        <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+        <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+        <symbol id="i-swap" viewBox="0 0 24 24"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/></symbol>
+        <symbol id="i-gift" viewBox="0 0 24 24"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13"/><path d="M12 8C3 8 5 1 9 3c2 1 3 5 3 5Zm0 0c9 0 7-7 3-5-2 1-3 5-3 5Z"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6l8-4Z"/><path d="m8 12 3 3 5-6"/></symbol>
+        <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 3H3v18h6M9 12h12m-5-5 5 5-5 5"/></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+      </defs>
+    </svg>
+
+    <a href="#resource-section" class="skip-link">Đến danh sách tài nguyên</a>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng chính">
+      <button class="icon-button sidebar-close" id="sidebar-close" aria-label="Đóng menu"><svg class="icon"><use href="#i-close"/></svg></button>
+      <div class="sidebar-scroll-area" id="sidebar-scroll-area" tabindex="0" role="group" aria-label="Menu điều hướng có thể cuộn">
+      <a href="#explore" class="brand" aria-label="BK Exchange — Trang chủ">
+        <span class="brand-mark"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="m7 12 11-6 11 6-11 6-11-6Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="m7 19 11 6 11-6M7 25l11 6 11-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span>BK <strong>Exchange</strong><small>KẾT NỐI · CHIA SẺ · SÁNG TẠO</small></span>
+      </a>
+      <div class="workspace-label">KHÔNG GIAN CỦA BẠN</div>
+      <nav class="main-nav">
+        <a href="#explore" data-view="explore" class="nav-link active"><svg class="icon"><use href="#i-grid"/></svg>Khám phá<span class="nav-dot"></span></a>
+        <a href="#favorites" data-view="favorites" class="nav-link"><svg class="icon"><use href="#i-heart"/></svg>Tin đã lưu<span class="nav-count" id="saved-count">0</span></a>
+        <a href="#mine" data-view="mine" class="nav-link"><svg class="icon"><use href="#i-box"/></svg>Tin của tôi<span class="nav-count" id="mine-count">0</span></a>
+      </nav>
+      <div class="workspace-label category-label">DANH MỤC TÀI NGUYÊN</div>
+      <nav class="category-nav" id="category-nav" aria-label="Danh mục tài nguyên"></nav>
+      <div class="sidebar-bottom">
+        <div class="community-card">
+          <span class="community-symbol">✳</span>
+          <strong>Giá trị cũ. Kết nối mới.</strong>
+          <p>Một món đồ bạn không dùng,<br />một ý tưởng được bắt đầu.</p>
+          <button class="text-button" data-action="create">Chia sẻ ngay <svg class="icon"><use href="#i-arrow"/></svg></button>
+        </div>
+        <button class="reset-button" data-action="reset"><svg class="icon"><use href="#i-refresh"/></svg>Khôi phục dữ liệu demo</button>
+        <div class="sidebar-foot">Dành cho cộng đồng sinh viên HUST <span>© 2026 BK Exchange</span></div>
+      </div>
+      </div>
+      <div class="sidebar-scroll-thumb" id="sidebar-scroll-thumb" aria-hidden="true" hidden></div>
+    </aside>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="sidebar"><svg class="icon"><use href="#i-menu"/></svg></button>
+          <span class="topbar-breadcrumb">Không gian sinh viên <span>/</span> <strong id="breadcrumb-current">Khám phá</strong></span>
+        </div>
+        <div class="topbar-actions">
+          <span class="demo-pill"><span></span>Bản demo</span>
+          <span class="topbar-divider"></span>
+          <button class="account-button" id="account-button"><span class="avatar avatar-primary"><svg class="icon"><use href="#i-user"/></svg></span><span id="account-name">Đăng nhập</span><svg class="icon small"><use href="#i-chevron"/></svg></button>
+        </div>
+      </header>
+
+      <main id="main-content">
+        <div class="intro-bento">
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <div class="hero-eyebrow"><span class="eyebrow-line"></span>TỪ BÁCH KHOA, CHO BÁCH KHOA</div>
+            <h1 id="hero-title">Đồ cũ, ý tưởng mới.<br /><span>Cùng Bách khoa sẻ chia.</span></h1>
+            <p>Kết nối những thứ bạn có với những điều bạn cần.<br class="desktop-break" /> Mua bán, trao đổi và chia sẻ tài nguyên trong cộng đồng HUST.</p>
+            <div class="hero-actions"><button class="button primary" data-action="create"><svg class="icon"><use href="#i-plus"/></svg>Đăng tin ngay</button><a href="#resource-section" class="hero-explore">Khám phá tài nguyên <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+            <div class="hero-community"><div class="avatar-stack"><span>HA</span><span>MT</span><span>LN</span><span>ĐK</span></div><span>Mỗi chia sẻ, <strong>thêm một cơ hội.</strong></span></div>
+          </div>
+          <div class="hero-art"><img src="assets/community.svg" alt="Minh họa sách, mạch điện và dụng cụ được kết nối để chia sẻ" /><span class="hero-art-note"><span></span>Kết nối tài nguyên, tiếp nối ý tưởng</span></div>
+        </section>
+
+        <section class="value-strip" id="value-strip" aria-label="Giá trị cộng đồng">
+          <div><span class="value-icon red"><svg class="icon"><use href="#i-swap"/></svg></span><span><strong>5 cách kết nối</strong><small>Từ mua bán đến sẻ chia</small></span></div>
+          <div><span class="value-icon gold"><svg class="icon"><use href="#i-book"/></svg></span><span><strong>Đúng thứ bạn cần</strong><small>Học tập, đồ án & nghiên cứu</small></span></div>
+          <div><span class="value-icon amber"><svg class="icon"><use href="#i-shield"/></svg></span><span><strong>Cộng đồng Bách khoa</strong><small>Cùng trường, dễ kết nối</small></span></div>
+        </section>
+        </div>
+
+        <section class="resource-section" id="resource-section" aria-labelledby="section-title">
+          <div class="section-heading"><div><div class="section-eyebrow" id="section-eyebrow">TÌM KIẾM. KẾT NỐI. BẮT ĐẦU.</div><h2 id="section-title">Dành cho ý tưởng tiếp theo của bạn<span class="heading-dot">.</span></h2><p id="view-description" hidden></p></div><button class="button primary" id="mine-create" data-action="create" hidden><svg class="icon"><use href="#i-plus"/></svg>Đăng tin mới</button></div>
+          <div class="discovery-panel">
+          <div class="search-row">
+            <div class="search-input-wrap"><svg class="icon"><use href="#i-search"/></svg><input id="search-input" type="search" placeholder="Bạn đang tìm gì? Arduino, giáo trình, dụng cụ..." aria-label="Tìm kiếm tài nguyên" autocomplete="off" /><kbd>/</kbd></div>
+            <select id="category-filter" aria-label="Lọc theo danh mục"><option value="all">Tất cả danh mục</option></select>
+            <select id="condition-filter" aria-label="Lọc theo tình trạng"><option value="all">Mọi tình trạng</option><option value="new">Mới / chưa sử dụng</option><option value="like-new">Như mới</option><option value="used">Đã qua sử dụng</option></select>
+          </div>
+          <div class="filter-row"><div class="type-filters" id="type-filters" role="group" aria-label="Hình thức kết nối"></div><button class="clear-filters" id="clear-filters" hidden>Xóa bộ lọc <svg class="icon"><use href="#i-close"/></svg></button></div>
+          </div>
+          <div class="results-toolbar"><p id="results-count" aria-live="polite"></p><div class="sort-label"><span id="sort-label-text">Sắp xếp</span><select id="sort-select" aria-label="Sắp xếp tài nguyên"><option value="newest">Mới nhất</option><option value="price-asc">Giá thấp đến cao</option><option value="price-desc">Giá cao đến thấp</option></select></div></div>
+          <div class="resource-grid" id="resource-grid"></div>
+          <div class="empty-state" id="empty-state" hidden></div>
+          <div class="end-of-list" id="end-of-list"><span></span>Bạn đã xem tất cả tài nguyên<span></span></div>
+        </section>
+
+        <section class="share-banner"><span class="share-banner-icon"><svg class="icon"><use href="#i-gift"/></svg></span><div><h3>Một góc bàn gọn hơn. Một ý tưởng đi xa hơn.</h3><p>Để những tài nguyên không còn dùng tiếp tục có ích với người khác.</p></div><button class="button secondary" data-action="create">Chia sẻ tài nguyên <svg class="icon"><use href="#i-arrow"/></svg></button></section>
+        <footer class="main-footer"><span><strong>BK Exchange</strong> · Làm cùng nhau, đi xa hơn.</span><span><svg class="icon"><use href="#i-info"/></svg>Demo học phần · Mọi kết nối và giao dịch đều giả lập</span></footer>
+      </main>
+    </div>
+
+    <dialog id="app-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div><div class="compact-scroll-thumb" id="dialog-scroll-thumb" aria-hidden="true" hidden></div></dialog>
+    <div class="compact-scroll-thumb page-scroll-thumb" id="page-scroll-thumb" aria-hidden="true" hidden></div>
+    <div class="toast-container" id="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
+    <noscript><div class="noscript-message">Vui lòng bật JavaScript để sử dụng bản demo BK Exchange.</div></noscript>
+  </body>
+</html>
